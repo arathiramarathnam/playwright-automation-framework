@@ -1,0 +1,29 @@
+{
+  "users": {
+    "validUser": {
+      "email": "test@example.com",
+      "password": "password123"
+    },
+    "invalidUser": {
+      "email": "invalid@example.com",
+      "password": "wrongpassword"
+    }
+  },
+  "products": {
+    "laptop": {
+      "name": "Gaming Laptop",
+      "price": "$1299.99",
+      "category": "Electronics"
+    },
+    "phone": {
+      "name": "Smartphone",
+      "price": "$699.99",
+      "category": "Electronics"
+    }
+  },
+  "urls": {
+    "login": "/login",
+    "home": "/",
+    "products": "/products"
+  }
+}
