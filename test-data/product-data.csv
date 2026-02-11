@@ -1,0 +1,7 @@
+productName,quantity,expectedPrice,category,testCase
+Laptop,1,1299.99,Electronics,Single laptop purchase
+Phone,2,699.99,Electronics,Multiple phone purchase
+Tablet,1,499.99,Electronics,Tablet purchase
+Headphones,3,99.99,Accessories,Multiple headphones
+Monitor,1,299.99,Electronics,Monitor purchase
+Keyboard,2,79.99,Accessories,Multiple keyboards

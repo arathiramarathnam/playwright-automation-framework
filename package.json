@@ -34,5 +34,8 @@
   "license": "ISC",
   "devDependencies": {
     "@playwright/test": "^1.49.1"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
   }
 }

@@ -71,7 +71,7 @@ export class UIElementsPage extends BasePage {
     return data; 
   }
 
-  async getTableHeaders() {
+  async getTableHeaders() { // employee id; 
     return await this.page.locator(this.tableHeaders).allTextContents();
   }
 
